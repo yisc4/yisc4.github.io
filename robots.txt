@@ -7,4 +7,4 @@ Allow: /
 User-agent: NaverBot
 Allow: /
 
-Sitemap: https://yisc4.github.io/bojon-tech/sitemap.xml
+Sitemap: https://yisc4.github.io/sitemap.xml
